@@ -122,7 +122,9 @@ class Relighting_Data(Dataset):
         if color is not None:
             img[img[:, :, -1] == 0.] = color
         
-        img = Image.fromarray(np.uint8(img[:, :, :3] * 255.))
+        # PNG is read as [0, 1] floats, while JPEG is read as [0, 255] uint8.
+        scale = 255.0 if np.issubdtype(img.dtype, np.floating) else 1.0
+        img = Image.fromarray(np.uint8(img[:, :, :3] * scale))
         return img
 
     def load_im_masked(self, img_path, mask_path, color):
