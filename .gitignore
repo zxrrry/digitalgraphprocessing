@@ -3,7 +3,6 @@
 # Local environments and generated run artifacts
 logs/
 wandb/
-smoke_test/
 neural_env/
 neural_gaffer_3d_relighting/3d_logs/
 3d_relighting_data/

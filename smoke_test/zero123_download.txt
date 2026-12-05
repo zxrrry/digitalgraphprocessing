@@ -1,0 +1,27 @@
+https://huggingface.co/kxic/zero123-xl/resolve/main/model_index.json
+ dir=models/zero123-xl
+ out=model_index.json
+https://huggingface.co/kxic/zero123-xl/resolve/main/image_encoder/config.json
+ dir=models/zero123-xl/image_encoder
+ out=config.json
+https://huggingface.co/kxic/zero123-xl/resolve/main/image_encoder/pytorch_model.bin
+ dir=models/zero123-xl/image_encoder
+ out=pytorch_model.bin
+https://huggingface.co/kxic/zero123-xl/resolve/main/vae/config.json
+ dir=models/zero123-xl/vae
+ out=config.json
+https://huggingface.co/kxic/zero123-xl/resolve/main/vae/diffusion_pytorch_model.bin
+ dir=models/zero123-xl/vae
+ out=diffusion_pytorch_model.bin
+https://huggingface.co/kxic/zero123-xl/resolve/main/unet/config.json
+ dir=models/zero123-xl/unet
+ out=config.json
+https://huggingface.co/kxic/zero123-xl/resolve/main/unet/diffusion_pytorch_model.bin
+ dir=models/zero123-xl/unet
+ out=diffusion_pytorch_model.bin
+https://huggingface.co/kxic/zero123-xl/resolve/main/scheduler/scheduler_config.json
+ dir=models/zero123-xl/scheduler
+ out=scheduler_config.json
+https://huggingface.co/kxic/zero123-xl/resolve/main/feature_extractor/preprocessor_config.json
+ dir=models/zero123-xl/feature_extractor
+ out=preprocessor_config.json
